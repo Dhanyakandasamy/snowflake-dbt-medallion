@@ -1,0 +1,52 @@
+customer_id,first_name,last_name,email,city,country,signup_date
+1,Emma,Sharma,emma.sharma1@example.com,Chennai,India,2025-10-09
+2,Kavya,Reddy,kavya.reddy2@example.com,Mumbai,India,2025-04-15
+3,Liam,Brown,liam.brown3@example.com,Dubai,UAE,2025-03-31
+4,Varun,Menon,varun.menon4@example.com,Chennai,India,2025-01-31
+5,Rahul,Reddy,rahul.reddy5@example.com,Hyderabad,India,2026-06-02
+6,Neha,Kumar,  NEHA.KUMAR6@EXAMPLE.COM ,Dubai,UAE,2025-07-23
+7,Olivia,Smith,olivia.smith7@example.com,Dubai,UAE,2026-03-06
+8,kavya,RAO,kavya.rao8@example.com,Toronto,Canada,2025-10-12
+9,Aarav,Wilson,aarav.wilson9@example.com,Mumbai,India,09/03/2026
+10,Karthik,Nair,karthik.nair10@example.com,Mumbai,,2025-08-09
+11,Sophia,Patel,sophia.patel11@example.com,Bengaluru,India,2025-04-05
+12,Sanjay,Sharma,  SANJAY.SHARMA12@EXAMPLE.COM ,London,UK,2025-12-19
+13,Neha,Nair,neha.nair13@example.com,Chennai,India,2026-04-16
+14,Shreya,Sharma,shreya.sharma14@example.com,Manchester,UK,2025-03-22
+15,Shreya,Nair,shreya.nair15@example.com,Toronto,Canada,2026-01-06
+16,varun,REDDY,varun.reddy16@example.com,Bengaluru,India,2025-02-16
+17,Liam,Reddy,liam.reddy17@example.com,Pune,India,2025-03-23
+18,Kavya,Taylor,  KAVYA.TAYLOR18@EXAMPLE.COM ,Bengaluru,India,25/01/2026
+19,Rohan,Rao,rohan.rao19@example.com,London,UK,2025-06-16
+20,Divya,Patel,divya.patel20@example.com,Hyderabad,,2025-10-01
+21,Olivia,Khan,olivia.khan21@example.com,Bengaluru,India,2025-06-25
+22,Shreya,Brown,shreya.brown22@example.com,Hyderabad,India,2025-06-17
+23,Aditya,Menon,aditya.menon23@example.com,Pune,India,2025-08-13
+24,liam,PATEL,  LIAM.PATEL24@EXAMPLE.COM ,Chennai,India,2025-08-23
+25,Priya,Wilson,priya.wilson25@example.com,London,UK,2026-02-15
+26,Rohan,Sharma,rohan.sharma26@example.com,Hyderabad,India,2025-11-19
+27,Arjun,Smith,arjun.smith27@example.com,Singapore,Singapore,10/02/2026
+28,Emma,Rao,emma.rao28@example.com,Mumbai,India,2025-09-29
+29,Vikram,Reddy,vikram.reddy29@example.com,Dubai,UAE,2026-07-06
+30,Rohan,Brown,  ROHAN.BROWN30@EXAMPLE.COM ,Toronto,,2026-03-15
+31,Varun,Menon,varun.menon31@example.com,London,UK,2025-08-13
+32,vikram,GUPTA,vikram.gupta32@example.com,Singapore,Singapore,2025-04-04
+33,Sophia,Kumar,sophia.kumar33@example.com,Bengaluru,India,2025-06-06
+34,Emma,Iyer,emma.iyer34@example.com,Manchester,UK,2025-03-07
+35,Sanjay,Menon,sanjay.menon35@example.com,Toronto,Canada,2026-04-25
+36,Nikhil,Nair,  NIKHIL.NAIR36@EXAMPLE.COM ,Dubai,UAE,12/01/2025
+37,Liam,Brown,liam.brown37@example.com,Bengaluru,India,2026-07-04
+38,Sophia,Nair,sophia.nair38@example.com,London,UK,2025-04-25
+39,Meera,Menon,meera.menon39@example.com,Mumbai,India,2026-04-10
+40,aarav,BROWN,aarav.brown40@example.com,Pune,,2026-05-28
+41,Sophia,Iyer,sophia.iyer41@example.com,Dubai,UAE,2025-04-19
+42,Emma,Nair,  EMMA.NAIR42@EXAMPLE.COM ,Dubai,UAE,2025-07-23
+43,Vikram,Patel,vikram.patel43@example.com,Mumbai,India,2026-07-07
+44,Sophia,Khan,sophia.khan44@example.com,Dubai,UAE,2025-01-01
+45,Neha,Patel,neha.patel45@example.com,Singapore,Singapore,20/01/2025
+46,Ananya,Khan,ananya.khan46@example.com,London,UK,2025-11-11
+47,Kavya,Kumar,kavya.kumar47@example.com,Hyderabad,India,2025-03-22
+48,rahul,BROWN,  RAHUL.BROWN48@EXAMPLE.COM ,Singapore,Singapore,2025-03-12
+49,Sophia,Gupta,sophia.gupta49@example.com,Mumbai,India,2025-05-12
+50,Liam,Rao,liam.rao50@example.com,Dubai,,2025-06-19
+7,Olivia,Smith,olivia.smith7@example.com,Dubai,UAE,2026-03-06

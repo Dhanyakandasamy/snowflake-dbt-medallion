@@ -1,0 +1,21 @@
+# dbt build output
+medallion_dbt/target/
+medallion_dbt/dbt_packages/
+medallion_dbt/logs/
+logs/
+
+# local Python
+.venv/
+venv/
+__pycache__/
+
+# never commit secrets
+.env
+*.p8
+*.pem
+.user.yml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

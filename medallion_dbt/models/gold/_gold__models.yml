@@ -1,0 +1,51 @@
+version: 2
+
+# GOLD = a star schema, ready for Power BI.
+#                dim_date
+#                   |
+#   dim_customers - fct_sales - dim_products
+
+models:
+  - name: fct_sales
+    description: Fact table. One row per order line. Use net_revenue for sales (cancelled = 0).
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_id
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_products')
+              field: product_id
+      - name: order_date
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_day
+
+  - name: dim_customers
+    description: One row per customer, with lifetime purchase stats and a value segment.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: customer_segment
+        tests:
+          - accepted_values:
+              values: ["High value", "Medium value", "Low value", "No purchases"]
+
+  - name: dim_products
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        tests: [unique, not_null]

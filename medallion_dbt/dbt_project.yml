@@ -1,0 +1,23 @@
+name: medallion_dbt
+version: "1.0.0"
+config-version: 2
+profile: medallion_dbt
+
+# Set paths explicitly (recommended for dbt Projects on Snowflake)
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  medallion_dbt:
+    # bronze/ only DECLARES the raw tables as sources. Loading them is Snowflake's job (COPY INTO).
+    silver:
+      +schema: silver            # dev -> DEV_SILVER, prod -> SILVER (see macros/generate_schema_name.sql)
+      +materialized: table
+      +tags: ["silver"]
+    gold:
+      +schema: gold              # dev -> DEV_GOLD,   prod -> GOLD
+      +materialized: table
+      +tags: ["gold"]

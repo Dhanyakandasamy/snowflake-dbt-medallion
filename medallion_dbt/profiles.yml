@@ -1,0 +1,24 @@
+# Connection settings for dbt Projects on Snowflake.
+# account / user are not needed: dbt runs as YOU, inside your own Snowflake account.
+# No passwords in this file, so it's safe to keep it in a public repo.
+medallion_dbt:
+  target: dev
+  outputs:
+    dev:                         # your sandbox -> builds DEV_SILVER, DEV_GOLD
+      type: snowflake
+      account: ""
+      user: ""
+      role: MEDALLION_ROLE
+      warehouse: MEDALLION_WH
+      database: MEDALLION_DB
+      schema: DEV
+      threads: 4
+    prod:                        # the real thing -> builds SILVER, GOLD (used by the scheduled task)
+      type: snowflake
+      account: ""
+      user: ""
+      role: MEDALLION_ROLE
+      warehouse: MEDALLION_WH
+      database: MEDALLION_DB
+      schema: PROD
+      threads: 4

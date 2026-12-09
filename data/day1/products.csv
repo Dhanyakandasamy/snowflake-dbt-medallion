@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,is_active
+1,Wireless Earbuds,Electronics,"2,499.00",true
+2,Bluetooth Speaker,Electronics,3299.00,1
+3,Smart Watch,Electronics,"8,999.00",1
+4,USB-C Charger,electronics ,1299.00,true
+5,Laptop Stand,Electronics,"1,899.00",Y
+6,Coffee Mug Set,Home,799.00,1
+7,Table Lamp,Home,"1,599.00",N
+8,Cushion Covers,home ,649.00,1
+9,Wall Clock,Home,"1,199.00",true
+10,Storage Box,Home,499.00,true
+11,SQL for Analysts,Books,699.00,1
+12,Data Modeling Guide,books ,899.00,1
+13,Python Basics,Books,599.00,true
+14,Cloud Fundamentals,Books,749.00,yes
+15,Dashboard Design,Books,999.00,1
+16,Yoga Mat,fitness ,1099.00,true
+17,Dumbbell Pair,Fitness,"2,199.00",Y
+18,Water Bottle,Fitness,399.00,Y
+19,Resistance Bands,Fitness,549.00,Y
+20,Fitness Tracker,fitness ,4499.00,Y

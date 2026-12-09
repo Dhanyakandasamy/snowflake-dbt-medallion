@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: silver_customers
+    description: Cleaned customers, one row per customer_id.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: email
+        tests: [not_null]
+      - name: signup_date
+        description: Parsed from two different source date formats.
+        tests: [not_null]
+
+  - name: silver_products
+    description: Cleaned products, one row per product_id.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+      - name: unit_price
+        tests: [not_null]
+
+  - name: silver_orders
+    description: Latest version of every order (incremental, merged on order_id).
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('silver_customers')
+              field: customer_id
+      - name: order_status
+        tests:
+          - accepted_values:
+              values: ["completed", "shipped", "pending", "cancelled"]
+
+  - name: silver_order_items
+    description: Valid order lines (quantity > 0).
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: order_id
+        tests:
+          - relationships:
+              to: ref('silver_orders')
+              field: order_id
+      - name: product_id
+        tests:
+          - relationships:
+              to: ref('silver_products')
+              field: product_id

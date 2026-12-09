@@ -1,0 +1,22 @@
+version: 2
+
+# BRONZE = raw data exactly as it arrived (loaded by snowflake/03_load_bronze.sql).
+# dbt doesn't build these tables. It only READS them, through {{ source('bronze', '...') }}.
+sources:
+  - name: bronze
+    database: MEDALLION_DB
+    schema: BRONZE
+    description: Raw CSV data loaded with COPY INTO. Every column is VARCHAR.
+    tables:
+      - name: customers
+        description: One row per customer per file. May contain duplicates.
+        columns:
+          - name: customer_id
+            tests: [not_null]
+      - name: products
+      - name: orders
+        description: Append-only. The same order can appear again in a later file when it changes.
+        columns:
+          - name: order_id
+            tests: [not_null]
+      - name: order_items
